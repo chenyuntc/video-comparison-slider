@@ -5,7 +5,7 @@ This is a very simple html to compare two videos.
 You can just download the html, and change the video path to your local mp4.
 
 
-## [Online Demo](https://yun.sfo2.digitaloceanspaces.com/t/main.html)
+## [Online Demo](https://f005.backblazeb2.com/file/do-space-public/t/main.html)
 
 
 
